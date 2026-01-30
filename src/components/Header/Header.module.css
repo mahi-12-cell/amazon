@@ -1,0 +1,146 @@
+/* MAIN HEADER */
+.header {
+  height: 60px;
+  background-color: #131921;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 15px;
+  position: sticky;
+  top: 0; 
+  z-index: 100;
+}
+
+/* Make all links independently clickable */
+.header a {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.header a:hover {
+  border: 1px solid white;
+  border-radius: 2px;
+}
+
+/* LOGO */
+.logoContainer img {
+  width: 120px;
+  margin-top: 5px;
+}
+
+/* LOCATION */
+.location {
+  display: flex;
+  flex-direction: row;
+}
+
+.locationIcon {
+  font-size: 22px;
+  margin-right: 3px;
+}
+
+.location p {
+  margin: 0;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.location span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* SEARCH BAR */
+.search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  height: 40px;
+  margin: 0 10px;
+}
+
+.search select {
+  height: 100%;
+  border: none;
+  background: #ddd;
+  padding: 0 8px;
+}
+
+.search input {
+  height: 100%;
+  width: 100%;
+  border: none;
+  padding: 0 10px;
+  outline: none;
+}
+
+.searchBtn {
+  height: 100%;
+  width: 45px;
+  border: none;
+  background: #febd69;
+  cursor: pointer;
+}
+
+/* RIGHT SECTION */
+.right {
+  display: flex;
+  gap: 15px;
+}
+
+/* FIX #1: STACK SIGN-IN (Hello + Account&Lists) */
+.account {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+/* FIX #2: STACK RETURNS & ORDERS */
+.orders {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+/* TEXT COLORS */
+.account p,
+.orders p {
+  font-size: 12px;
+  margin: 0;
+  color: #ccc;
+}
+
+.account span,
+.orders span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* FIX #3: SPACE BETWEEN FLAG + EN */
+.language {
+  display: flex;
+  align-items: center;
+  gap: 4px; /* ← ONLY NEW LINE ADDED */
+}
+
+/* CART */
+.cart {
+  position: relative;
+}
+
+.cartCount {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: #f08804;
+  color: black;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 12px;
+}
